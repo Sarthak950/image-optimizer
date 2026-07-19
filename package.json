@@ -1,0 +1,25 @@
+{
+  "name": "image-to-webp-converter",
+  "version": "1.0.0",
+  "description": "Convert PNG, JPEG, and JPG images to WebP format while preserving directory structure",
+  "main": "convert-to-webp.js",
+  "scripts": {
+    "convert": "node convert-to-webp.js",
+    "test": "node convert-to-webp.js --help"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  },
+  "keywords": [
+    "image",
+    "webp",
+    "converter",
+    "sharp",
+    "png",
+    "jpeg",
+    "jpg"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
